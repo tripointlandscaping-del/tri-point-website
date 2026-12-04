@@ -10073,5 +10073,63 @@ Tri-Point Landscaping serves commercial properties throughout Macomb County and 
 
 Visit [tripointlandscaping.com](https://tripointlandscaping.com) to see more details about our commercial services, or call today for your free consultation.
     `,
+  }
+,
+  {
+    slug: "grounds-maintenance-contract-macomb-county",
+    title: "What Is Grounds Maintenance and What Should Your Contract Include",
+    description: "Learn what grounds maintenance covers and the essential contract terms every property owner in Macomb County should know.",
+    date: "December 4, 2026",
+    category: "Commercial",
+    readTime: "5 min read",
+    content: `
+## What Is Grounds Maintenance, Really?
+
+Grounds maintenance sounds straightforward until you're standing in front of a property manager or HOA board trying to explain exactly what you're paying for. At its core, **grounds maintenance is the ongoing care of outdoor spaces** to keep them safe, functional, and visually appealing. But that definition alone won't help you sleep at night knowing your contract is solid.
+
+In Macomb County, where we deal with clay-heavy soil, freeze-thaw cycles that crack pavement, and four distinct seasons that each demand different attention, grounds maintenance typically includes lawn mowing, seasonal cleanup, landscaping repairs, and property inspections. The key word is "typically." What it actually includes at your property depends entirely on your contract.
+
+## The Core Services That Should Be in Your Contract
+
+A solid grounds maintenance contract needs to spell out exactly who does what, when, and how often. Here's what to look for:
+
+**Lawn mowing and cutting** should specify:
+- Mowing frequency (weekly during growing season, bi-weekly during slower periods)
+- Cutting height (typically 3 to 3.5 inches in Michigan to prevent stress and weeds)
+- Edging, trimming, and blowing debris off walkways
+- When mowing starts and stops (early April through mid-November in Washington Township)
+
+**Seasonal services** matter in Michigan. Spring cleanup includes clearing winter debris, pruning dead branches, and preparing beds. Fall cleanup means leaf removal (critical here, as our oak and maple trees drop heavily by October), gutter cleaning, and winterization of irrigation systems. These should have specific dates or windows in your contract.
+
+**Landscaping maintenance** covers weeding beds, mulch refreshment, and monitoring plant health. In Macomb County's humid climate, fungal issues and pest pressure are real concerns. Your contract should state whether the vendor treats these problems or just identifies them.
+
+**Property inspections** are often overlooked but essential. The vendor should walk the entire property regularly (at least monthly) and report hazards: broken irrigation lines, damaged pavement, overgrown sight lines, or pest activity.
+
+## What Your Contract Must Clarify
+
+Don't let vague language create disputes later. Here are the specifics that matter:
+
+**Response time for emergencies.** If a winter storm drops 8 inches of snow on your commercial lot in Macomb County, does your vendor respond within 2 hours? 4 hours? Your contract should state this clearly. (Note: Tri-Point Landscaping handles commercial snow removal only, not residential driveways.)
+
+**Liability and insurance.** Your contract should confirm the vendor carries **general liability and workers' compensation insurance**. Ask for a certificate of insurance naming your property as an additional insured. This protects you if someone is injured on the job.
+
+**Equipment and product standards.** Does the vendor use commercial-grade equipment? What type of fertilizer, weed control, or mulch? In Michigan's wet springs, using the wrong mulch can lead to mold and fungal issues. Specify brands or quality standards if you have preferences.
+
+**Price structure and adjustments.** Lawn mowing typically ranges from $40 to $100 per cut depending on property size. Your contract should lock in pricing or state clearly how and when rates adjust. Snow removal, if you're a commercial property needing it, has separate pricing that should be detailed separately.
+
+**Communication and reporting.** How often do you hear from your vendor? Weekly texts? Monthly reports? A contract that leaves this undefined means you might discover problems weeks after they appear. Request photos or brief notes after each visit.
+
+## Red Flags to Avoid
+
+If a contract says "grounds maintenance as needed" without defining what that means, don't sign it. If it doesn't mention insurance or liability, walk away. If pricing is vague or "to be determined," you're setting yourself up for surprise invoices.
+
+Also, check whether your vendor is properly registered. In Michigan, a legitimate landscaping company should be a registered LLC, registered as a sole proprietor, or a corporation. This isn't a "nice to have." It affects your legal protection if something goes wrong.
+
+## Ready for a Contract That Actually Works
+
+Grounds maintenance is too important to leave to handshake agreements. Whether you're managing a commercial property in Washington Township, an HOA in Macomb County, or a retail plaza, you deserve a contract that protects your investment and sets clear expectations.
+
+Tri-Point Landscaping is highly rated on Google (4.9 rating) and handles both lawn care and landscaping for commercial and residential properties. We're available 7am to 9pm daily, and you can call or text us at [(586) 327-8080](tel:+15863278080) to discuss what a solid grounds maintenance agreement looks like for your property. We'll walk through specifics, answer questions, and provide a free estimate with no pressure. Contact us today at [tripointlandscaping.com](/contact) to get started.
+    `,
   },
 ];
