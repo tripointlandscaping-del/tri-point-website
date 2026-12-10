@@ -9,6 +9,7 @@ import StickyMobileBar from "./components/StickyMobileBar";
 import SnowPlowIntro from "./components/SnowPlowIntro";
 import ExitIntentPopup from "./components/ExitIntentPopup";
 import CookieBanner from "./components/CookieBanner";
+import AttributionCapture from "./components/AttributionCapture";
 import ContactConversion from "./components/ContactConversion";
 import { aggregateRatingSchema, FOUNDING_DATE, GBP_URL, openingHoursSpecification } from "./lib/business";
 
@@ -91,8 +92,9 @@ export default function RootLayout({
             gtag('js', new Date());
             gtag('config', 'G-0E3BSQGJ9Z');
             // Page views still go to Google Ads everywhere except /contact.
-            // A visit to the estimate page is not a conversion. quote_request
-            // fires from ContactConversion on a call, text, or detected form submit.
+            // Opening the estimate page is not a conversion. ContactConversion
+            // sends ads_conversion_Contact_Us_1 only after Jobber confirms the
+            // quote form was submitted.
             gtag('config', 'AW-17037272520', {
               send_page_view: window.location.pathname !== '/contact'
             });
@@ -227,6 +229,7 @@ export default function RootLayout({
         <SnowPlowIntro />
         <ExitIntentPopup />
         <CookieBanner />
+        <AttributionCapture />
         <ContactConversion />
       </body>
     </html>

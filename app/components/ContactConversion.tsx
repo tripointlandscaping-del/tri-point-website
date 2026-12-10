@@ -1,6 +1,9 @@
 "use client";
 
 import { useEffect } from "react";
+import { captureLandingAttribution } from "../lib/attribution";
+import { isJobberOrigin, isJobberSubmit, isQuoteFormWindow, QUOTE_FORM_EMBED_ID } from "../lib/jobberSubmit";
+import { buildLeadEvents, type LeadMethod } from "../lib/leadEvents";
 
 declare global {
   interface Window {
@@ -11,70 +14,21 @@ declare global {
 const SEND_TO = process.env.NEXT_PUBLIC_GOOGLE_ADS_CONVERSION_SEND_TO;
 const ADS_SEND_TO = SEND_TO && /^AW-\d+\/[\w-]+$/.test(SEND_TO) ? SEND_TO : undefined;
 
-function track(method: "call" | "text" | "form") {
+function track(method: LeadMethod) {
   if (typeof window.gtag !== "function") return;
-  window.gtag("event", "quote_request", {
-    method,
-    event_category: "lead",
-  });
-  if (ADS_SEND_TO) {
-    window.gtag("event", "conversion", { send_to: ADS_SEND_TO });
+  const attribution = captureLandingAttribution();
+  for (const event of buildLeadEvents(method, attribution, ADS_SEND_TO)) {
+    window.gtag("event", event.name, event.params);
   }
 }
 
-const JOBBER_ORIGINS = new Set([
-  "https://clienthub.getjobber.com",
-  "https://secure.getjobber.com",
-  "https://getjobber.com",
-  "https://www.getjobber.com",
-]);
-
-function isJobberOrigin(origin: string): boolean {
-  return JOBBER_ORIGINS.has(origin);
-}
-
-function isSubmitText(value: string): boolean {
-  const text = value.trim().toLowerCase();
-  if (!text || text.length > 160) return false;
-  if (text === "close" || text === "scrolltop" || text === "recaptcha-setup") return false;
-  if (/^\d+(\.\d+)?(px)?$/.test(text)) return false;
-  return (
-    text === "submitted" ||
-    text === "work_request_submitted" ||
-    text === "form_submitted" ||
-    text === "request_submitted" ||
-    /^work request submitted[.!]?$/.test(text) ||
-    /^form submitted[.!]?$/.test(text) ||
-    /^thank you[.!]?$/.test(text) ||
-    /^thank you for (your |submitting )/.test(text)
-  );
-}
-
-function isJobberSubmit(data: unknown): boolean {
-  if (typeof data === "string") return isSubmitText(data);
-  if (!data || typeof data !== "object") return false;
-  const record = data as Record<string, unknown>;
-  if (record.submitted === true) return true;
-  const eventName = [record.type, record.event, record.name, record.action]
-    .filter((value): value is string => typeof value === "string")
-    .join(" ")
-    .toLowerCase();
-  if (!eventName) return false;
-  if (record.success === true && /submit|work_request|request_submitted/.test(eventName)) return true;
-  return (
-    eventName === "submitted" ||
-    eventName === "work_request_submitted" ||
-    eventName === "form_submitted" ||
-    eventName === "request_submitted"
-  );
-}
-
-// Fires quote_request on a real call, text, or (when Jobber reports one) form
-// submit. Visiting /contact does not count.
+// quote_request still records a call, text, or confirmed quote-form submit.
+// ads_conversion_Contact_Us_1 is only in the form case, and only after Jobber
+// reports that the quote form was submitted. Opening the page does not count.
 export default function ContactConversion() {
   useEffect(() => {
     const lastFired: Record<string, number> = {};
-    const fire = (method: "call" | "text" | "form") => {
+    const fire = (method: LeadMethod) => {
       const now = Date.now();
       if (lastFired[method] && now - lastFired[method] < 2000) return;
       lastFired[method] = now;
@@ -93,7 +47,10 @@ export default function ContactConversion() {
 
     const onMessage = (event: MessageEvent) => {
       if (!isJobberOrigin(event.origin)) return;
-      if (isJobberSubmit(event.data)) fire("form");
+      if (!isJobberSubmit(event.data)) return;
+      const quoteFrame = document.getElementById(QUOTE_FORM_EMBED_ID)?.querySelector("iframe")?.contentWindow ?? null;
+      if (!isQuoteFormWindow(event.source, quoteFrame)) return;
+      fire("form");
     };
 
     document.addEventListener("click", onClick);
