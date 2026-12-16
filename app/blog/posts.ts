@@ -10195,5 +10195,76 @@ If you're managing an apartment complex in Macomb County or Washington Township 
 
 Call [(586) 327-8080](tel:+15863278080) or [contact Tri-Point Landscaping](/contact) for a free estimate. We're available 7am to 9pm daily, and you can reach us by phone or text anytime. Let's talk about what your complex needs to look its best year-round.
     `,
+  }
+,
+  {
+    slug: "how-to-get-rid-of-dandelions-without-killing-lawn-macomb-county",
+    title: "How to Get Rid of Dandelions Without Killing Your Lawn in Macomb County",
+    description: "Remove dandelions from your Macomb County lawn safely. Learn proven methods that won't harm grass, plus timing tips for Michigan's climate.",
+    date: "December 16, 2026",
+    category: "Lawn Care",
+    readTime: "6 min read",
+    content: `
+## The Dandelion Problem in Macomb County
+
+Dandelions are relentless in Washington Township and across Macomb County. Our heavy clay soil and cool Michigan springs create perfect conditions for them to thrive, especially when grass is still waking up from winter dormancy. The frustration is real: you want them gone, but broadcast herbicides can damage desirable turf, and aggressive pulling leaves holes that invite new weeds.
+
+The good news? You don't have to choose between killing dandelions and killing your lawn. The key is understanding **when** to act and **how** to target them specifically.
+
+## Timing Matters: Spring and Fall Are Your Windows
+
+In Macomb County, dandelions are most vulnerable in mid-April through May and again from late August through September. These periods align with our soil temperature patterns and the plant's growth cycle.
+
+**Spring is the prime window.** Once soil temperatures reach 50-55°F (usually by mid-to-late April here), dandelions are actively growing but their root systems are still concentrating energy on early leaf development. This is when **selective herbicides work best** because the plant is in peak growth mode and absorbs treatment most effectively.
+
+Fall applications work too, but they're secondary. By October, dandelions are redirecting energy back to their taproots for winter storage, making them slightly less responsive to herbicides.
+
+**Never treat during hot summers.** Between June and August, when temperatures consistently hit 80°F+, any herbicide treatment stresses your grass more than it hurts the weeds. Wait until fall or next spring.
+
+## Manual Removal: The Right Way
+
+If you prefer not to use chemicals, hand removal works, but only if you do it correctly. Many people pull dandelions in July and wonder why they're back in two weeks. That's because **dandelions have taproots that can extend 10-12 inches deep** into our clay-based Macomb County soil.
+
+Here's what actually works:
+
+* **Wait for rain or water first.** Soft soil makes extraction easier and reduces the chance of breaking the taproot.
+* **Use a dandelion digger or narrow spade.** Insert it straight down beside the plant, angling slightly under the taproot.
+* **Lever up slowly** rather than pulling hard. You want to extract the entire root, not snap it off at the crown.
+* **Fill the hole with topsoil and seed** immediately. This prevents the hole from becoming a weed magnet.
+* **Time it for spring or early fall** when you have the energy to do this properly. Spot-treating 20 dandelions in April beats frantically pulling 200 in July.
+
+## Selective Herbicides: Precision Over Overkill
+
+If you want faster results, **selective herbicides are your answer.** These products target broadleaf weeds like dandelions while leaving grass unharmed.
+
+Look for products containing **2,4-D, MCPA, or dicamba** applied as a liquid spray. Apply only to dandelion leaves, not to surrounding grass. These translocating herbicides move through the plant's system and kill it from root to leaf.
+
+**Application timing in Macomb County:**
+* Spray when dandelions are actively growing (mid-April through May or late August through September)
+* Apply when temps are 50-70°F and no rain is forecast for at least 24 hours
+* Never spray during heat waves or just before rain, which can wash off the treatment before it's absorbed
+* Re-treat any survivors 10-14 days later if needed
+
+**Two warnings:** Avoid broad-spectrum herbicides like glyphosate (Roundup), which kill anything they touch, including your lawn. Also, repeated use of the same active ingredient can build resistance, so rotate products from year to year.
+
+## Prevention: Stop New Dandelions Before They Start
+
+The real win is preventing new dandelions from establishing. A thick, healthy lawn is the best defense.
+
+* **Mow at 3-3.5 inches** during the growing season. Tall grass shades the soil and crowds out dandelion seedlings.
+* **Keep soil healthy.** Macomb County's native clay compacts easily. Core aerate in fall to improve root depth and water penetration.
+* **Overseed thin spots** in spring and fall. Bare patches are open invitations for weeds.
+* **Water deeply but infrequently** to encourage deep grass roots that compete with dandelions.
+
+Consistent lawn maintenance makes dandelion control almost automatic. A lawn mowed regularly and kept thick has far fewer problems than a neglected one.
+
+## Let Professionals Handle It
+
+Managing dandelions while protecting your lawn takes knowledge, timing, and follow-through. If you'd rather focus on enjoying your yard than battling weeds, **this is the time to call in help.** Spring is here, dandelions are emerging, and April through May is the ideal window for professional treatment.
+
+Tri-Point Landscaping serves Washington Township and all of Macomb County with targeted lawn care solutions that get results without damaging your turf. We know the local soil conditions, our climate patterns, and the exact timing that works best here.
+
+**Call [Tri-Point Landscaping at (586) 327-8080](tel:+15863278080) or visit [tripointlandscaping.com](/contact) to schedule your free estimate.** We're available 7am to 9pm daily, and you can call or text anytime. Let us take the guesswork out of dandelion control so your lawn can thrive.
+    `,
   },
 ];
