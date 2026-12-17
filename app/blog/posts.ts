@@ -10266,5 +10266,61 @@ Tri-Point Landscaping serves Washington Township and all of Macomb County with t
 
 **Call [Tri-Point Landscaping at (586) 327-8080](tel:+15863278080) or visit [tripointlandscaping.com](/contact) to schedule your free estimate.** We're available 7am to 9pm daily, and you can call or text anytime. Let us take the guesswork out of dandelion control so your lawn can thrive.
     `,
+  }
+,
+  {
+    slug: "lawn-striping-professional-mowing-patterns-macomb-county",
+    title: "Lawn Striping: How to Get Those Professional Mowing Patterns in Macomb County",
+    description: "Learn how to stripe your lawn like the pros. Tri-Point Landscaping shares mowing techniques, equipment tips, and timing for perfect patterns.",
+    date: "December 17, 2026",
+    category: "Lawn Care",
+    readTime: "7 min read",
+    content: `
+## Why Those Lawn Stripes Actually Matter (and What They Really Are)
+
+That gorgeous alternating pattern you see on well-maintained lawns isn't magic, and it's not from special lawn paint. Lawn striping is an optical illusion created by the direction you mow combined with how grass blades bend and reflect light. When you mow in one direction, grass blades bend away from you, appearing darker. When you mow perpendicular to that, blades bend toward you and reflect more light, appearing lighter. Macomb County's clay-heavy soil and cool-season grasses like fescue and bluegrass are actually ideal for creating crisp, visible stripes because these grass types have stiffer blades that hold the bend pattern longer than soft, tropical grasses.
+
+The real benefit? Striping forces you to mow in straight, overlapping lines. That eliminates missed patches, creates even cutting height, and prevents soil compaction in random spots. It's not just pretty, it's also healthier lawn maintenance.
+
+## The Equipment You Actually Need
+
+You don't need expensive specialty gear to stripe your lawn. Here's what matters:
+
+**Mower type:** A rotary mower (the most common residential type) works fine. Zero-turn radius mowers make straighter lines because they're easier to control and don't require three-point turns at property edges. Tri-Point Landscaping uses commercial zero-turn equipment precisely because it delivers precision that standard push mowers struggle with.
+
+**Roller attachment:** This is optional but effective. A roller mounted on the back of your mower bends grass uniformly as you cut. You can buy aftermarket rollers for $60-$150, or some newer mowers come with integrated rollers. The roller doesn't cut grass, it just presses the blades down in your mowing direction.
+
+**Blade condition:** Dull blades tear grass instead of cutting cleanly. Torn blade tips turn brown and reduce contrast in your stripes. Sharpen your blades every 20-25 hours of mowing. In Washington Township, that's roughly every 3-4 weeks during peak growing season from May through September.
+
+## The Actual Technique: Step by Step
+
+Striping isn't complicated, but precision matters.
+
+**Step 1: Choose your starting line.** Pick the straightest edge of your property, usually the driveway or street side. Mow a straight line down the center or along that edge. This is your anchor line.
+
+**Step 2: Mow perpendicular strips.** From the anchor line, mow the next strip in the opposite direction, overlapping your previous pass by 2-3 inches. Continue alternating directions for the entire lawn. Macomb County's typical residential lots (averaging 0.3-0.5 acres) need about 10-15 passes for crisp visibility.
+
+**Step 3: Rotate your pattern weekly.** If you stripe north-south every week, grass will start to grow in those directions and you'll lose the contrast. Next week, go east-west. The following week, try diagonal. Rotation prevents ruts and keeps grass blades flexible.
+
+**Step 4: Mow at the right height and frequency.** For Michigan's cool-season grasses, mow at 2.5 to 3.5 inches tall. Never cut more than one-third of the blade length in a single mowing. If your grass grows from 2 inches to 4 inches between cuts, you're waiting too long. During peak season (May-August), plan on weekly mowing for maximum stripe definition.
+
+## Timing and Seasonal Considerations in Macomb County
+
+Stripe visibility depends on grass health and growth rate. Early May through late June is when you'll see the most dramatic stripes, because spring growth is fast and grass is actively bending. July and August heat (Macomb County averages 80-85°F in July) slows growth slightly, so stripes become less sharp unless you're using a roller. Early September offers a second window of excellent striping before fall dormancy arrives.
+
+Don't waste energy striping in April or October when grass grows slowly and blades are floppy. Wait until May when soil temperatures hit 55-60°F consistently and grass is actively growing.
+
+## When to Call the Professionals
+
+Striping is achievable for homeowners willing to invest time and equipment maintenance. But here's the reality: getting professional-quality stripes week after week requires a zero-turn mower (most homeowners use push mowers), blade sharpening discipline, and strict adherence to timing. That's the difference between a DIY stripe and the patterns Tri-Point Landscaping maintains for residential properties across Washington Township.
+
+If your lawn is over 0.5 acres, has tricky obstacles, or you're simply tired of weekend mowing, professionals deliver consistent, crisp stripes every single week without the guesswork.
+
+## Ready for Perfect Stripes This Season
+
+Summer is here, and that means peak striping season in Macomb County. If you've been thinking about professional lawn care, now is the time to get on a consistent schedule. Tri-Point Landscaping maintains residential lawns across Washington Township with mowing plans that include precision striping. Lawn mowing costs range from $40 to $100 per cut depending on your property size, and you'll see professional results starting with your first appointment.
+
+Call or text [Tri-Point Landscaping at (586) 327-8080](tel:+15863278080) today for a free estimate. Business hours are 7am to 9pm daily, and you can reach us 24/7 by phone or text. Visit [tripointlandscaping.com](/contact) to book your first service. Your lawn deserves stripes, and your weekends deserve freedom.
+    `,
   },
 ];
