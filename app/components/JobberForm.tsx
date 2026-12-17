@@ -1,11 +1,24 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
+import { captureLandingAttribution, directFormUrl, withAttribution } from "../lib/attribution";
 import { EMAIL, PHONE_DISPLAY, PHONE_TEL } from "../lib/business";
+import { QUOTE_FORM_EMBED_ID, QUOTE_FORM_URL } from "../lib/jobberSubmit";
 
-const CLIENT_HUB_ID = "ba649197-6964-43ad-a933-86b6459afbf6-1714768";
-const FORM_URL =
-  "https://clienthub.getjobber.com/client_hubs/ba649197-6964-43ad-a933-86b6459afbf6/public/work_request/embedded_work_request_form?form_id=1714768";
+const CLIENT_HUB_ID = QUOTE_FORM_EMBED_ID;
+
+function QuoteFormLink({ className, children }: { className: string; children: ReactNode }) {
+  const ref = useRef<HTMLAnchorElement>(null);
+  useEffect(() => {
+    if (!ref.current) return;
+    ref.current.href = directFormUrl(QUOTE_FORM_URL, captureLandingAttribution(), window.location.search);
+  }, []);
+  return (
+    <a ref={ref} href={QUOTE_FORM_URL} target="_blank" rel="noopener noreferrer" className={className}>
+      {children}
+    </a>
+  );
+}
 
 function DirectContact({ prominent }: { prominent: boolean }) {
   return (
@@ -30,9 +43,9 @@ function DirectContact({ prominent }: { prominent: boolean }) {
         <a href={`mailto:${EMAIL}`} className="inline-flex items-center justify-center border border-gray-300 bg-white px-4 py-2.5 text-sm font-semibold text-gray-900 hover:border-green-700">
           Email us
         </a>
-        <a href={FORM_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center border border-gray-300 bg-white px-4 py-2.5 text-sm font-semibold text-gray-900 hover:border-green-700">
+        <QuoteFormLink className="inline-flex items-center justify-center border border-gray-300 bg-white px-4 py-2.5 text-sm font-semibold text-gray-900 hover:border-green-700">
           Open the request form
-        </a>
+        </QuoteFormLink>
       </div>
     </div>
   );
@@ -60,6 +73,11 @@ export default function JobberForm() {
   useEffect(() => {
     if (loaded.current) return;
     loaded.current = true;
+    const attributedUrl = withAttribution(
+      QUOTE_FORM_URL,
+      captureLandingAttribution(),
+      window.location.search,
+    );
 
     let cancelled = false;
     const settleTimers: number[] = [];
@@ -102,7 +120,7 @@ export default function JobberForm() {
     const script = document.createElement("script");
     script.src = "https://d3ey4dbjkt2f6s.cloudfront.net/assets/static_link/work_request_embed_snippet.js";
     script.setAttribute("clienthub_id", CLIENT_HUB_ID);
-    script.setAttribute("form_url", FORM_URL);
+    script.setAttribute("form_url", attributedUrl);
     script.async = true;
     script.onload = () => {
       apply();
