@@ -10322,5 +10322,80 @@ Summer is here, and that means peak striping season in Macomb County. If you've 
 
 Call or text [Tri-Point Landscaping at (586) 327-8080](tel:+15863278080) today for a free estimate. Business hours are 7am to 9pm daily, and you can reach us 24/7 by phone or text. Visit [tripointlandscaping.com](/contact) to book your first service. Your lawn deserves stripes, and your weekends deserve freedom.
     `,
+  }
+,
+  {
+    slug: "choose-right-grass-seed-michigan",
+    title: "How to Choose the Right Grass Seed for Michigan: A Macomb County Guide",
+    description: "Learn which grass seeds thrive in Michigan's climate. Practical tips for Washington Township lawns, soil types, and planting timing.",
+    date: "December 22, 2026",
+    category: "Lawn Care",
+    readTime: "5 min read",
+    content: `
+## Why Grass Seed Choice Matters in Michigan
+
+Walking into a garden center and grabbing whatever grass seed looks good is a recipe for wasted money and a patchy lawn. Michigan's climate, especially here in Macomb County, is unforgiving. We get cold winters that dip to minus 10 degrees Fahrenheit and humid summers that bring disease pressure. Your soil type matters too. Much of Washington Township sits on **heavy clay soil**, which drains poorly and compacts easily. The wrong grass seed won't germinate properly, won't survive our winters, and won't handle the temperature swings we experience from September through May.
+
+## Cool-Season Grasses: The Only Real Option for Michigan
+
+Forget warm-season grasses like Bermuda or St. Augustine. They die in Michigan winters. You need **cool-season grasses** that actively grow in spring and fall, go dormant in deep winter, and tolerate temperature fluctuations.
+
+The three best options for Macomb County are:
+
+* **Perennial Ryegrass**: Germinates quickly (7-10 days), handles foot traffic well, and establishes faster than other cool-season varieties. It's ideal if you need results this season.
+* **Kentucky Bluegrass**: Slower to germinate (14-21 days) but incredibly durable. It spreads through rhizomes (underground runners) and repairs itself from damage. This is your best long-term choice for Michigan lawns.
+* **Tall Fescue**: Drought-tolerant once established, with deep roots that handle clay soil better than bluegrass. Many Michigan landscapers blend this with bluegrass for resilience.
+
+**Most professional recommendations for Michigan lawns suggest a blend**: 50% Kentucky bluegrass, 30% perennial ryegrass, and 20% tall fescue. This gives you fast germination, long-term durability, and soil adaptability.
+
+## Timing: When to Plant in Michigan
+
+Michigan gives you two planting windows, and timing is everything.
+
+**Fall (best option)**: August 15 through September 30. Soil temperatures are still warm (above 60 degrees Fahrenheit), which triggers germination. Nights cool down, reducing stress on seedlings. Fall rain is reliable. Seeds establish strong roots before winter dormancy. This is why most experienced lawn professionals in Washington Township recommend fall seeding.
+
+**Spring (acceptable, less ideal)**: April 1 through May 15, once soil temperatures consistently reach 50 degrees Fahrenheit. Spring seeding works, but summer heat and inconsistent moisture can stress new seedlings. You'll need more frequent watering.
+
+Avoid late spring and summer seeding entirely. Heat stress kills young grass seedlings.
+
+## Matching Seed to Your Soil Type
+
+Macomb County's heavy clay soil needs specific attention. Clay holds water, compacts easily, and suffocates roots if not amended.
+
+Before buying seed, get your soil tested through Michigan State University Extension (it costs about $30). Your results will show:
+
+* pH level (most grasses prefer 6.0 to 7.0)
+* Organic matter content (clay typically tests low)
+* Drainage capacity
+
+**For clay soil in Washington Township**, work in 1 to 2 inches of compost before seeding. This improves drainage and adds nutrients. Avoid pure sand or peat; compost is superior for clay.
+
+If your lawn has compacted areas from foot traffic or equipment, **aerate before seeding**. This breaks up clay and creates direct contact between seed and soil, which is essential for germination.
+
+## Seed Quality and Germination Rates
+
+Not all grass seed bags are created equal. Check the label:
+
+* **Pure seed percentage**: Should be at least 95%. Lower percentages mean you're paying for filler.
+* **Germination rate**: Look for 85% or higher. This tells you what percentage of seeds will actually sprout.
+* **Weed content**: Should be less than 0.5%. Michigan's clay soils already fight weeds; you don't need more.
+* **Manufactured date**: Seed loses viability over time. Buy seed from the current year if possible.
+
+Expect to pay $40 to $80 per 50-pound bag for quality Michigan-appropriate seed. Cheap seed from big-box stores often contains lower germination rates and irrelevant varieties for our climate.
+
+## Aftercare: The First 30 Days Matter Most
+
+Germination takes 7 to 21 days depending on seed type. During this window, your soil must stay consistently moist, not waterlogged.
+
+Water lightly 2 to 3 times daily for 10 to 14 days, then gradually reduce frequency as seedlings develop true leaves. By day 30, your new grass should handle normal watering schedules. Mow when grass reaches 3 to 4 inches tall, cutting no more than one-third of the blade length.
+
+## Get Your Lawn Ready This Fall
+
+If you're planning to seed in late August or September, now is the time to prepare your soil. Fall is the ideal window for establishing strong grass in Macomb County, and rushing this process will cost you money and frustration next spring.
+
+Tri-Point Landscaping can handle soil testing, aeration, compost application, and seeding, so your lawn establishes properly the first time. We know Michigan soils and what thrives here in Washington Township.
+
+[Contact Tri-Point Landscaping](/contact) or call [(586) 327-8080](tel:+15863278080) for a free estimate on lawn seeding and soil preparation. We're available 7am to 9pm daily, and you can text anytime. Let's get your lawn ready for next season.
+    `,
   },
 ];
