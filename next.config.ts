@@ -17,6 +17,18 @@ const nextConfig: NextConfig = {
       })),
     ];
   },
+  async headers() {
+    return [
+      {
+        source: "/lawn-quote",
+        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
+      },
+      {
+        source: "/lawn-quote/:path*",
+        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
+      },
+    ];
+  },
 };
 
 export default nextConfig;
